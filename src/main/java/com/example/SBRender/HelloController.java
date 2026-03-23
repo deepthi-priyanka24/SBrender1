@@ -1,7 +1,7 @@
 
 package com.example.SBRender;
 import org.springframework.web.bind.annotation.*;
-@CrossOrigin(origins = "http://localhost:5173/")
+@CrossOrigin(origins = "https://render-frontend-s3eu.onrender.com")
 @RestController
 @RequestMapping("/api")
 public class HelloController {
@@ -10,3 +10,4 @@ public class HelloController {
         return "Hello from Spring Boot \uD83D\uDE80";
     }
 }
+//Available at your primary URL https://render-backend-gdip.onrender.com
